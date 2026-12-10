@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>更新记录 · 林俊轩</title>
+<meta name="description" content="本网站的更新记录，每次改动按天标注日期。">
+<meta name="theme-color" content="#3b82f6">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛠️</text></svg>">
+</head>
+<body>
+<div class="layout">
+
+  <aside class="sidebar">
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" hidden>
+    <div class="side-top">
+      <a class="side-brand" href="index.html">林俊轩<span>LIN JUNXUAN</span></a>
+      <label class="nav-toggle-label" for="nav-toggle">☰ 菜单</label>
+    </div>
+    <nav class="side-nav" aria-label="站内导航">
+      <p class="side-group">内容</p>
+      <a href="index.html">首页</a>
+      <a href="education.html">学历</a>
+      <a href="sports.html">运动</a>
+      <a href="games.html">游戏</a>
+      <a href="travel.html">旅游</a>
+      <a href="society.html">社会经历</a>
+      <p class="side-group">关于本站</p>
+      <a href="changelog.html" aria-current="page">更新记录</a>
+    </nav>
+  </aside>
+
+  <main class="page-main" id="main">
+    <div class="page">
+
+      <nav class="breadcrumb" aria-label="面包屑"><a href="index.html">首页</a> / 更新记录</nav>
+
+      <header class="page-head">
+        <p class="eyebrow">06 / Changelog</p>
+        <h1 class="page-title">更新记录</h1>
+        <p class="page-lead">每次改动都在这里加一条，日期写到天；首页右下角的「网站最后更新时间」跟着最新一条走。</p>
+      </header>
+
+      <ol class="log">
+        <li class="log-item" data-date="2026-12-10">
+          <div class="log-date">2026-12-10</div>
+          <div class="log-body">
+            <h2>首页日期自动同步</h2>
+            <ul>
+              <li>首页「网站最后更新时间」在线上打开时自动读取本页最新一条的日期，不用再手动改两处。</li>
+              <li>本地双击预览（file://）读不到同源文件，回退显示写死的静态日期。</li>
+              <li>顺带修正首页「社会经历」卡片：去掉已移到志愿服务页的三下乡描述。</li>
+            </ul>
+          </div>
+        </li>
+        <li class="log-item" data-date="2026-12-10">
+          <div class="log-date">2026-12-10</div>
+          <div class="log-body">
+            <h2>荣誉独立成页</h2>
+            <ul>
+              <li>荣誉从大学篇页内区块改为独立页面 <code>edu-honors.html</code>，入口与其他子页一样放在大学篇。</li>
+              <li>收录 AI 杯篮球赛冠军、HarmonyOS 应用开发者基础认证、星闪鸿蒙杯完赛证书三张。</li>
+            </ul>
+          </div>
+        </li>
+        <li class="log-item" data-date="2026-12-10">
+          <div class="log-date">2026-12-10</div>
+          <div class="log-body">
+            <h2>荣誉页补充两张证书</h2>
+            <ul>
+              <li>加入华为开发者学堂「HarmonyOS 应用开发者基础认证」证书（2026-11-27 取得）。</li>
+              <li>加入 2026 第三届「星闪鸿蒙杯」创新应用挑战赛完赛证书（队伍「路飞狠队」）。</li>
+              <li>两张证书由 PDF / 原图转成 1200 宽的网页版图片后放进 <code>images/</code>。</li>
+            </ul>
+          </div>
+        </li>
+        <li class="log-item" data-date="2026-12-10">
+          <div class="log-date">2026-12-10</div>
+          <div class="log-body">
+            <h2>大学篇补充荣誉</h2>
+            <ul>
+              <li>新增「荣誉」区块：2025 年人工智能学院「AI 杯」篮球赛冠军。</li>
+            </ul>
+          </div>
+        </li>
+        <li class="log-item" data-date="2026-12-10">
+          <div class="log-date">2026-12-10</div>
+          <div class="log-body">
+            <h2>大学篇新增「志愿服务」页</h2>
+            <ul>
+              <li>新页面 <code>edu-volunteer.html</code>：收录潮州三下乡 AI 科普（机器狗授课 / 演示、无人机群飞）与回高中寒假招生宣传。</li>
+              <li>三下乡从「社会经历」页移出，社会经历页现在只保留驾照。</li>
+              <li>大学篇汇总页加入「志愿服务」入口。</li>
+            </ul>
+          </div>
+        </li>
+        <li class="log-item" data-date="2026-12-10">
+          <div class="log-date">2026-12-10</div>
+          <div class="log-body">
+            <h2>去掉大学篇页内的分段切换</h2>
+            <ul>
+              <li>移除大学篇、学生会、实验室三页顶部的「大学篇｜学生会｜实验室」切换菜单。</li>
+              <li>进入子页后改用面包屑「大学篇」回退到汇总页。</li>
+            </ul>
+          </div>
+        </li>
+        <li class="log-item" data-date="2026-12-10">
+          <div class="log-date">2026-12-10</div>
+          <div class="log-body">
+            <h2>侧栏去掉大学篇子菜单，改为页面内入口</h2>
+            <ul>
+              <li>左侧栏只保留「学历」一项，不再嵌套学生会 / 实验室。</li>
+              <li>学历页的「深圳技术大学」变成可点击卡片，后面标「（点击了解更多）」，点进去是新的大学篇汇总页。</li>
+              <li>新增 <code>university.html</code>（大学篇），页内用分段切换进入学生会 / 实验室，两个子页顶部也有同一条切换。</li>
+            </ul>
+          </div>
+        </li>
+        <li class="log-item" data-date="2026-12-10">
+          <div class="log-date">2026-12-10</div>
+          <div class="log-body">
+            <h2>移除全站共享缩放</h2>
+            <ul>
+              <li>删掉 <code>zoom.js</code> 与侧栏缩放控件：它会把记忆下来的比例在某些页面重放，导致整页像被缩小 10%。</li>
+              <li>缩放交回浏览器原生（<code>Ctrl +</code> / <code>Ctrl 0</code>、触控板手势），全站不再有自定义比例。</li>
+            </ul>
+          </div>
+        </li>
+        <li class="log-item" data-date="2026-12-10">
+          <div class="log-date">2026-12-10</div>
+          <div class="log-body">
+            <h2>全站共享缩放</h2>
+            <ul>
+              <li>左侧栏底部加入缩放控件：− / 百分比 / +，点百分比恢复 100%。</li>
+              <li>缩放值存在浏览器本地，跳转到任意页面都保持同一个比例。</li>
+              <li>Ctrl + 滚轮、Ctrl + <code>+</code> / <code>-</code> / <code>0</code> 同样走这套缩放。</li>
+            </ul>
+          </div>
+        </li>
+        <li class="log-item" data-date="2026-12-10">
+          <div class="log-date">2026-12-10</div>
+          <div class="log-body">
+            <h2>改为侧边栏多页面结构</h2>
+            <ul>
+              <li>左侧栏作为菜单，学历下设「大学篇」二级菜单：学生会、实验室。</li>
+              <li>每个栏目独占一个页面，不再共用一个长滚动页。</li>
+              <li>新增独立页面：首页、学历、学生会、实验室、运动、游戏、旅游、社会经历、更新记录。</li>
+              <li>项目与 App 的照片并入「实验室」页。</li>
+            </ul>
+          </div>
+        </li>
+        <li class="log-item" data-date="2026-12-10" style="border-left-color: var(--text-3)">
+          <div class="log-date">2026-12-10</div>
+          <div class="log-body">
+            <h2>站点首次搭建（单页版，已被上面的多页面版替换）</h2>
+            <ul>
+              <li>整理学历、运动、游戏、社会经历四栏内容。</li>
+              <li>加入学历第三站（君里学校）、第四站（中山纪念中学）。</li>
+              <li>预留 73 星、市榜百强、3D 建模、拓展板、项目与 App 的图片位置。</li>
+            </ul>
+          </div>
+        </li>
+      </ol>
+
+      <section class="block">
+        <h2 class="block-title">维护方式</h2>
+        <p class="page-lead" style="margin-bottom: 0">
+          改完页面后，在 <code>changelog.html</code> 的 <code>&lt;ol class="log"&gt;</code> 最上面插入一条
+          <code>&lt;li class="log-item" data-date="YYYY-MM-DD"&gt;</code>，并把首页右下角
+          <code>网站最后更新时间</code> 的日期改成同一天即可。
+        </p>
+      </section>
+    </div>
+  </main>
+
+</div></body>
+</html>

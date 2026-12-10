@@ -934,3 +934,447 @@ a:hover {
     padding-left: 40px;
   }
 }
+
+/* ============================================================
+   多页面 + 侧边栏布局
+   ============================================================ */
+
+.layout {
+  display: grid;
+  grid-template-columns: 268px minmax(0, 1fr);
+  min-height: 100vh;
+}
+
+/* ------------------------------- 侧边栏 ------------------------------- */
+
+.sidebar {
+  position: sticky;
+  top: 0;
+  align-self: start;
+  height: 100vh;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--s3);
+  padding: var(--s5) var(--s4);
+  border-right: 1px solid var(--line);
+  background: var(--surface-2);
+}
+
+.side-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s2);
+}
+
+.side-brand {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-family: var(--font-display);
+  font-size: 1.375rem;
+  line-height: 1.2;
+  color: var(--text);
+  text-decoration: none;
+}
+
+.side-brand span {
+  font-family: var(--font-mono);
+  font-size: 0.625rem;
+  letter-spacing: 0.18em;
+  color: var(--text-3);
+}
+
+.nav-toggle-label {
+  display: none;
+}
+
+.side-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: var(--fs-sm);
+}
+
+.side-group {
+  margin: var(--s3) 0 var(--s1);
+  font-family: var(--font-mono);
+  font-size: var(--fs-caps);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--text-3);
+}
+
+.side-nav > a {
+  display: block;
+  padding: 7px var(--s3);
+  border: 1px solid transparent;
+  border-radius: var(--r-md);
+  color: var(--text-2);
+  text-decoration: none;
+}
+
+.side-nav > a:hover {
+  background: var(--surface);
+  color: var(--text);
+}
+
+.side-nav > a[aria-current="page"] {
+  background: color-mix(in srgb, var(--primary) 12%, var(--surface));
+  border-color: color-mix(in srgb, var(--primary) 28%, transparent);
+  color: var(--primary-ink);
+  font-weight: 600;
+}
+
+/* 子页面打开时，上一级菜单同步加粗（不加底色，只强调层级） */
+.side-nav > a[aria-current="true"] {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.side-foot {
+  margin: auto 0 0;
+  padding-top: var(--s3);
+  border-top: 1px solid var(--line);
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  line-height: 1.6;
+  color: var(--text-3);
+}
+
+/* ------------------------------- 内容区 ------------------------------- */
+
+.page-main {
+  min-width: 0;
+}
+
+.page {
+  width: min(880px, 100% - 2 * var(--s5));
+  margin-inline: auto;
+  padding: clamp(32px, 5vw, 64px) 0 var(--s6);
+}
+
+/* 底部多留滚动空间（游戏页） */
+.page--tall {
+  padding-bottom: clamp(120px, 22vh, 240px);
+}
+
+.breadcrumb {
+  margin-bottom: var(--s4);
+  font-size: var(--fs-sm);
+  color: var(--text-3);
+}
+
+.breadcrumb a {
+  color: var(--text-2);
+}
+
+.page-head {
+  margin-bottom: var(--s5);
+  padding-bottom: var(--s5);
+  border-bottom: 1px solid var(--line);
+}
+
+.page-title {
+  margin: var(--s1) 0 var(--s3);
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 400;
+  line-height: 1.15;
+}
+
+.page-lead {
+  max-width: 62ch;
+  margin: 0 0 var(--s3);
+  color: var(--text-2);
+}
+
+/* 网站最后更新时间：首页内容末尾右对齐的一行小字 */
+.site-updated {
+  margin: var(--s5) 0 0;
+  text-align: right;
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  color: var(--text-3);
+}
+
+.page-updated {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: var(--fs-caps);
+  color: var(--text-3);
+  white-space: nowrap;
+}
+
+@media (max-width: 860px) {
+  .site-updated {
+    right: var(--s3);
+    bottom: var(--s3);
+    font-size: 0.625rem;
+  }
+}
+
+.block + .block {
+  margin-top: var(--s6);
+  padding-top: var(--s6);
+  border-top: 1px solid var(--line);
+}
+
+.block-title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--s2) var(--s3);
+  margin: 0 0 var(--s4);
+  font-family: var(--font-display);
+  font-size: var(--fs-h2);
+  font-weight: 400;
+}
+
+/* 首页入口卡片 */
+.home-grid {
+  display: grid;
+  gap: var(--s4);
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+}
+
+.home-card {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: var(--s5);
+  border: 1px solid var(--line);
+  border-radius: var(--r-lg);
+  background: var(--surface);
+  box-shadow: var(--shadow-sm);
+  color: var(--text);
+  text-decoration: none;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+}
+
+.home-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+  border-color: color-mix(in srgb, var(--primary) 30%, var(--line));
+}
+
+.home-ico {
+  font-size: 1.5rem;
+  line-height: 1;
+}
+
+.home-card b {
+  font-size: 1.0625rem;
+}
+
+.home-card span {
+  color: var(--text-3);
+  font-size: var(--fs-sm);
+}
+
+/* 移动端：侧边栏折叠成顶部菜单 */
+@media (max-width: 860px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    height: auto;
+    max-height: 82vh;
+    gap: var(--s2);
+    padding: var(--s3) var(--s4);
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+    background: color-mix(in srgb, var(--surface) 94%, transparent);
+    backdrop-filter: saturate(180%) blur(12px);
+  }
+
+  .nav-toggle-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px var(--s3);
+    border: 1px solid var(--line);
+    border-radius: var(--r-full);
+    background: var(--surface);
+    font-size: var(--fs-sm);
+    color: var(--text-2);
+    cursor: pointer;
+  }
+
+  .side-nav {
+    display: none;
+    padding-bottom: var(--s2);
+  }
+
+  .nav-toggle:checked ~ .side-nav {
+    display: flex;
+  }
+
+  .side-foot {
+    display: none;
+  }
+
+  .page {
+    width: min(880px, 100% - 2 * var(--s4));
+  }
+}
+
+/* 学校列表里的可点击项 */
+.school--link {
+  color: var(--text);
+  text-decoration: none;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+}
+
+.school--link:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+  border-color: color-mix(in srgb, var(--primary) 30%, var(--line));
+}
+
+.school-more {
+  margin-left: 6px;
+  font-size: var(--fs-sm);
+  font-weight: 400;
+  color: var(--primary-ink);
+}
+
+/* 单行横向滚动卡片组 */
+.shot-row {
+  display: flex;
+  gap: var(--s4);
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  padding-bottom: var(--s3);
+  -webkit-overflow-scrolling: touch;
+}
+
+.shot-row > .card {
+  flex: 0 0 clamp(240px, 44vw, 320px);
+  scroll-snap-align: start;
+}
+
+.shot-row::-webkit-scrollbar {
+  height: 8px;
+}
+
+.shot-row::-webkit-scrollbar-track {
+  background: var(--surface-2);
+  border-radius: var(--r-full);
+}
+
+.shot-row::-webkit-scrollbar-thumb {
+  background: var(--line);
+  border-radius: var(--r-full);
+}
+
+.shot-row::-webkit-scrollbar-thumb:hover {
+  background: color-mix(in srgb, var(--primary) 40%, var(--line));
+}
+
+/* 图文横排条目：左图右文（游戏页） */.media-list {
+  display: grid;
+  gap: var(--s4);
+}
+
+.media-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+  align-items: center;
+  gap: var(--s4);
+  padding: var(--s4);
+  border: 1px solid var(--line);
+  border-radius: var(--r-lg);
+  background: var(--surface);
+  box-shadow: var(--shadow-sm);
+}
+
+.media-body .card-kicker {
+  margin-bottom: 6px;
+}
+
+.media-body h3 {
+  margin: 0;
+  font-size: 1.0625rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.shot--contain img {
+  object-fit: contain;
+}
+
+/* 图片可点击查看大图 */
+.shot-open {
+  display: block;
+  width: 100%;
+  height: 100%;
+  cursor: zoom-in;
+}
+
+/* 图片上方的标题（图文行） */
+.media-title {
+  margin: 0 0 var(--s2);
+  font-size: 1.0625rem;
+  font-weight: 600;
+  line-height: 1.4;
+  text-align: left;
+}
+
+/* 只有图片的上下列 */
+.media-row--solo {
+  grid-template-columns: 1fr;
+  align-items: start;
+}
+
+@media (max-width: 700px) {
+  .media-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* 紧凑时间轴：时间与内容同列，圆点更小、间距更紧 */
+.timeline--compact::before {
+  left: 10px;
+}
+
+.timeline--compact .tl-item {
+  padding: 0 0 var(--s4) 32px;
+}
+
+.timeline--compact .tl-item::before {
+  left: 5px;
+  top: 7px;
+  width: 10px;
+  height: 10px;
+  border-width: 2px;
+  box-shadow: none;
+}
+
+.timeline--compact .tl-date {
+  margin-bottom: 2px;
+  padding: 0;
+  background: none;
+  border: 0;
+  font-size: 0.6875rem;
+  letter-spacing: 0.08em;
+  color: var(--text-3);
+}
+
+.timeline--compact .tl-title {
+  font-size: 1rem;
+}
+
+.timeline--compact .tl-desc {
+  margin-top: 2px;
+}
+
+.timeline--compact .tl-meta {
+  margin-top: var(--s2);
+}

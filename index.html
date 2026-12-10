@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>林俊轩 · 个人主页</title>
-<meta name="description" content="林俊轩的个人主页：学历、运动、游戏、社会经历，以及单片机项目与 App。">
+<meta name="description" content="林俊轩的个人主页：学历、运动、游戏、旅游、社会经历。每个栏目单独一页，更新都标注日期。">
 <meta name="theme-color" content="#3b82f6">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -13,705 +13,95 @@
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛠️</text></svg>">
 </head>
 <body>
-<a class="skip-link" href="#main">跳到正文</a>
+<div class="layout">
 
-<header class="topbar">
-  <div class="wrap topbar-inner">
-    <a class="brand" href="#top">
-      <b>林俊轩</b>
-      <span>LIN JUNXUAN</span>
-    </a>
-    <nav class="nav" aria-label="站内导航">
-      <a href="#education">学历</a>
-      <a href="#sports">运动</a>
-      <a href="#games">游戏</a>
-      <a href="#travel">旅游</a>
-      <a href="#society">社会经历</a>
-      <a href="#projects">项目</a>
-      <a href="#changelog">更新记录</a>
-      <span class="nav-updated">更新 <time class="last-updated" datetime="2026-12-10">2026-12-10</time></span>
+  <aside class="sidebar">
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" hidden>
+    <div class="side-top">
+      <a class="side-brand" href="index.html">林俊轩<span>LIN JUNXUAN</span></a>
+      <label class="nav-toggle-label" for="nav-toggle">☰ 菜单</label>
+    </div>
+    <nav class="side-nav" aria-label="站内导航">
+      <p class="side-group">内容</p>
+      <a href="index.html" aria-current="page">首页</a>
+      <a href="education.html">学历</a>
+      <a href="sports.html">运动</a>
+      <a href="games.html">游戏</a>
+      <a href="travel.html">旅游</a>
+      <a href="society.html">社会经历</a>
+      <p class="side-group">关于本站</p>
+      <a href="changelog.html">更新记录</a>
     </nav>
-  </div>
-</header>
+  </aside>
 
-<main id="main">
-  <!-- ============================ Hero ============================ -->
-  <section class="hero" id="top">
-    <div class="wrap">
-      <p class="eyebrow">深圳技术大学 · 人工智能学院 · 物联网工程</p>
-      <h1 class="hero-name">
-        林俊轩
-        <small>Hardware · Apps · Photography · Games</small>
-      </h1>
-      <p class="hero-lead">
-        从中山到深圳，在 <strong>208 物联网通信实验室</strong> 折腾单片机、写上位机 App、给学生会拍活动照片，
-        闲下来打几场王者、骑车放风筝。这个页面按时间收录我做过的事，
-        <strong>每次更新都会标注日期</strong>。
-      </p>
+  <main class="page-main" id="main">
+    <div class="page">
 
-      <ul class="chips">
-        <li class="chip chip--primary">🛠️ 单片机 / 嵌入式</li>
-        <li class="chip">📱 安卓 · 鸿蒙 · iOS · Windows 上位机</li>
-        <li class="chip">📷 摄影 / 推文排版</li>
-        <li class="chip">🏓 球类都打一点</li>
-        <li class="chip">🎮 王者荣耀 73 星</li>
-      </ul>
+      <header class="page-head">
+        <p class="eyebrow">关键词留空</p>
+        <h1 class="page-title">林俊轩</h1>
+        <!-- 首页简介先留空，文案定了再替换这行占位 -->
+        <p class="page-lead">简介留空</p>
+      </header>
 
-      <ul class="hero-stats">
-        <li class="hero-stat">
-          <b>5</b>
-          <span>段求学经历，现在在深技大</span>
-        </li>
-        <li class="hero-stat">
-          <b>8</b>
-          <span>常玩的运动项目</span>
-        </li>
-        <li class="hero-stat">
-          <b>73<span style="font-size:1rem">星</span></b>
-          <span>王者荣耀历史最高段位</span>
-        </li>
-        <li class="hero-stat">
-          <b><time class="last-updated" datetime="2026-12-10">2026-12-10</time></b>
-          <span>本站最后更新日期</span>
-        </li>
-      </ul>
-    </div>
-  </section>
-  <!-- ============================ 学历 ============================ -->
-  <section class="section" id="education">
-    <div class="wrap">
-      <div class="section-head">
-        <span class="section-index">01 / Education</span>
-        <h2 class="section-title">学历</h2>
-        <p class="section-sub">从三乡的幼儿园一路读到深圳，五站。第五站还在进行中，可以展开看细节。</p>
-      </div>
-
-      <ol class="school-list">
-        <li class="school">
-          <span class="school-no" aria-hidden="true">01</span>
-          <div>
-            <h3 class="school-name">中山市三乡镇桥头幼儿园</h3>
-            <p class="school-meta">求学第 1 站 · 幼儿园</p>
-          </div>
-        </li>
-        <li class="school">
-          <span class="school-no" aria-hidden="true">02</span>
-          <div>
-            <h3 class="school-name">中山市三乡镇载德小学</h3>
-            <p class="school-meta">求学第 2 站 · 小学</p>
-          </div>
-        </li>
-        <li class="school">
-          <span class="school-no" aria-hidden="true">03</span>
-          <div>
-            <h3 class="school-name">中山市三乡镇君里学校</h3>
-            <p class="school-meta">求学第 3 站 · 中学</p>
-          </div>
-        </li>
-        <li class="school">
-          <span class="school-no" aria-hidden="true">04</span>
-          <div>
-            <h3 class="school-name">中山市中山纪念中学</h3>
-            <p class="school-meta">求学第 4 站 · 中学</p>
-          </div>
-        </li>
-        <li class="school">
-          <span class="school-no" aria-hidden="true">05</span>
-          <div>
-            <h3 class="school-name">深圳技术大学</h3>
-            <p class="school-meta">求学第 5 站 · 2025 年 9 月入学 · 人工智能学院 物联网工程 · 现大二</p>
-          </div>
-        </li>
-      </ol>
-
-      <details class="accordion" open>
-        <summary>
-          <span class="card-ico" aria-hidden="true">🎓</span>
-          <span>展开：大学篇 —— 学生会 &amp; 实验室</span>
-          <span class="chev" aria-hidden="true">▼</span>
-        </summary>
-        <div class="accordion-body">
-
-          <!-- 学生会篇 -->
-          <div class="sub-block">
-            <h3 class="sub-title">
-              学生会篇
-              <span class="tag">人工智能学院 · 宣传部</span>
-            </h3>
-            <ul class="intro-list">
-              <li>大一进入人工智能学院学生会宣传部，担任干事；大二晋升为宣传部副部长。</li>
-              <li>做过推文排版，有秀米、可画使用经验。</li>
-              <li>会简单摄影，用过相机（参与过多场院内活动的摄影）。</li>
-            </ul>
-
-            <h4 class="eyebrow" style="margin-bottom: var(--s3)">大一 · 干事</h4>
-            <ol class="timeline">
-              <li class="tl-item">
-                <span class="tl-date">2025 · 10</span>
-                <h4 class="tl-title">院学生会换届大会推文排版</h4>
-              </li>
-              <li class="tl-item">
-                <span class="tl-date">2025 · 11</span>
-                <h4 class="tl-title">参加摄影培训</h4>
-              </li>
-              <li class="tl-item">
-                <span class="tl-date">2025 · 12</span>
-                <h4 class="tl-title">程序员节活动物资搬运</h4>
-              </li>
-              <li class="tl-item">
-                <span class="tl-date">2025 年新年晚会期间</span>
-                <h4 class="tl-title">负责摄影器材搬运</h4>
-              </li>
-              <li class="tl-item">
-                <span class="tl-date">2026 · 03</span>
-                <h4 class="tl-title">妇女节活动摄影</h4>
-              </li>
-              <li class="tl-item">
-                <span class="tl-date">2026 · 03</span>
-                <h4 class="tl-title">人工智能学院第一季度第二批次就业实习双选会邀请函</h4>
-              </li>
-              <li class="tl-item">
-                <span class="tl-date">2026 · 04</span>
-                <h4 class="tl-title">与健康院联谊活动后台中控</h4>
-              </li>
-              <li class="tl-item">
-                <span class="tl-date">2026 · 06</span>
-                <h4 class="tl-title">腾讯 mini 活动摄影</h4>
-              </li>
-            </ol>
-
-            <h4 class="eyebrow" style="margin: var(--s6) 0 var(--s3)">大二 · 副部长</h4>
-            <ol class="timeline">
-              <li class="tl-item">
-                <span class="tl-date">2026 · 09</span>
-                <h4 class="tl-title">志愿招募令推文排版</h4>
-              </li>
-              <li class="tl-item">
-                <span class="tl-date">2026 · 09</span>
-                <h4 class="tl-title">体育院队招新推文排版</h4>
-              </li>
-              <li class="tl-item">
-                <span class="tl-date">2026 · 10</span>
-                <h4 class="tl-title">全国大学生职业规划大赛院赛推文排版</h4>
-              </li>
-              <li class="tl-item">
-                <span class="tl-date">2026 · 12</span>
-                <h4 class="tl-title">运动会活动摄影</h4>
-              </li>
-              <li class="tl-item">
-                <span class="tl-date">2026 · 12</span>
-                <h4 class="tl-title">创新力走进深技大讲座活动摄影</h4>
-              </li>
-            </ol>
-
-            <h4 class="eyebrow" style="margin: var(--s6) 0 var(--s3)">带领部门新生制作推文</h4>
-            <ol class="timeline">
-              <li class="tl-item">
-                <span class="tl-date">2026 · 10</span>
-                <h4 class="tl-title">学院送清凉推文排版</h4>
-              </li>
-              <li class="tl-item">
-                <span class="tl-date">2026 · 12</span>
-                <h4 class="tl-title">运动会回顾推文排版</h4>
-              </li>
-            </ol>
-          </div>
-
-          <!-- 实验室篇 -->
-          <div class="sub-block">
-            <h3 class="sub-title">
-              实验室篇
-              <span class="tag">208 物联网通信实验室</span>
-            </h3>
-            <ul class="intro-list">
-              <li>进入 208 物联网通信实验室，从单片机、芯片模组做到手机 App 与上位机软件。</li>
-              <li>做过安卓 App、鸿蒙 App、HTML 网站。</li>
-              <li>玩过海思芯片（WS63、BS20、谛听）、ESP32 各种型号、STM32、树莓派 3B、香橙派 AI Pro 8T。</li>
-              <li>学过一点 3D 建模，作品照片见下方。</li>
-            </ul>
-
-            <ul class="chips" style="margin-bottom: var(--s5)">
-              <li class="chip">安卓 App</li>
-              <li class="chip">鸿蒙 App</li>
-              <li class="chip">HTML 网站</li>
-              <li class="chip">海思 WS63</li>
-              <li class="chip">海思 BS20</li>
-              <li class="chip">谛听</li>
-              <li class="chip">ESP32 各型号</li>
-              <li class="chip">STM32</li>
-              <li class="chip">树莓派 3B</li>
-              <li class="chip">香橙派 AI Pro 8T</li>
-              <li class="chip">3D 建模（入门）</li>
-              <li class="chip">拓展板设计（入门）</li>
-            </ul>
-
-            <ol class="timeline">
-              <li class="tl-item">
-                <span class="tl-date">鸿蒙应用开发培训</span>
-                <h4 class="tl-title">取得鸿蒙应用开发基础证书</h4>
-                <p class="tl-desc">参加星光学堂举办的鸿蒙应用开发培训，并通过考核拿到基础证书。</p>
-                <div class="tl-meta">
-                  <span class="tag tag--success">已获证书</span>
-                  <span class="tag">星光学堂</span>
-                </div>
-              </li>
-              <li class="tl-item">
-                <span class="tl-date">2026 · 星闪杯</span>
-                <h4 class="tl-title">参加星闪杯：线上初选通过，线下路演止步</h4>
-                <p class="tl-desc">通过线上初选，线下路演被淘汰。第一次把实验室的东西拿到赛场上讲，收获比名次多。</p>
-                <div class="tl-meta">
-                  <span class="tag tag--success">线上初选通过</span>
-                  <span class="tag tag--danger">线下路演淘汰</span>
-                </div>
-              </li>
-              <li class="tl-item">
-                <span class="tl-date">大二上</span>
-                <h4 class="tl-title">在公司实习：做上位机 App 与 Windows 软件</h4>
-                <p class="tl-desc">为公司做安卓、鸿蒙、iOS 的上位机 App，以及 Windows 上位机软件。</p>
-                <div class="tl-meta">
-                  <span class="tag">安卓</span>
-                  <span class="tag">鸿蒙</span>
-                  <span class="tag">iOS</span>
-                  <span class="tag">Windows 上位机</span>
-                </div>
-              </li>
-            </ol>
-
-            <div class="shots" style="margin-top: var(--s5)">
-              <figure class="shot">
-                <img src="images/3d-model.jpg" alt="3D 建模作品渲染图" loading="lazy"
-                     onload="this.closest('.shot').classList.add('has-img')"
-                     onerror="this.closest('.shot').classList.add('no-img')">
-                <div class="shot-ph" aria-hidden="true">
-                  <span class="shot-ph-ico">🧊</span>
-                  <span>3D 建模作品</span>
-                  <code>images/3d-model.jpg</code>
-                </div>
-                <figcaption>3D 建模作品</figcaption>
-              </figure>
-              <figure class="shot">
-                <img src="images/harmony-cert.jpg" alt="鸿蒙应用开发基础证书照片" loading="lazy"
-                     onload="this.closest('.shot').classList.add('has-img')"
-                     onerror="this.closest('.shot').classList.add('no-img')">
-                <div class="shot-ph" aria-hidden="true">
-                  <span class="shot-ph-ico">📜</span>
-                  <span>鸿蒙应用开发基础证书</span>
-                  <code>images/harmony-cert.jpg</code>
-                </div>
-                <figcaption>鸿蒙应用开发基础证书（星光学堂）</figcaption>
-              </figure>
-              <figure class="shot">
-                <img src="images/pcb-board.jpg" alt="自己画的拓展板实物照片" loading="lazy"
-                     onload="this.closest('.shot').classList.add('has-img')"
-                     onerror="this.closest('.shot').classList.add('no-img')">
-                <div class="shot-ph" aria-hidden="true">
-                  <span class="shot-ph-ico">🧩</span>
-                  <span>拓展板作品</span>
-                  <code>images/pcb-board.jpg</code>
-                </div>
-                <figcaption>自己画的简单拓展板</figcaption>
-              </figure>
-            </div>
-          </div>
-
+      <section class="block" style="border-top: 0; margin-top: 0; padding-top: 0">
+        <h2 class="block-title">内容</h2>
+        <div class="home-grid">
+          <a class="home-card" href="education.html">
+            <span class="home-ico" aria-hidden="true">🎓</span>
+            <b>学历</b>
+            <span>桥头幼儿园 → 载德小学 → 君里学校 → 中山纪念中学 → 深圳技术大学</span>
+          </a>
+          <a class="home-card" href="sports.html">
+            <span class="home-ico" aria-hidden="true">🏓</span>
+            <b>运动</b>
+            <span>乒乓球、匹克球、羽毛球、篮球、桌球、滑雪、骑车、放风筝</span>
+          </a>
+          <a class="home-card" href="games.html">
+            <span class="home-ico" aria-hidden="true">🎮</span>
+            <b>游戏</b>
+            <span>王者荣耀最高 73 星 · 不知火舞中山市 100 强</span>
+          </a>
+          <a class="home-card" href="travel.html">
+            <span class="home-ico" aria-hidden="true">🧳</span>
+            <b>旅游</b>
+            <span>去过的城市按时间收录（内容整理中）</span>
+          </a>
+          <a class="home-card" href="society.html">
+            <span class="home-ico" aria-hidden="true">🚗</span>
+            <b>社会经历</b>
+            <span>驾照 2025-09-11</span>
+          </a>
+          <a class="home-card" href="changelog.html">
+            <span class="home-ico" aria-hidden="true">🗓️</span>
+            <b>更新记录</b>
+            <span>每次改动按天记录，最新一条在最上面</span>
+          </a>
         </div>
-      </details>
+      </section>
+
+      <p class="site-updated">网站最后更新时间 <time datetime="2026-12-10">2026-12-10</time></p>
     </div>
-  </section>
-  <!-- ============================ 运动 ============================ -->
-  <section class="section section--tint" id="sports">
-    <div class="wrap">
-      <div class="section-head">
-        <span class="section-index">02 / Sports</span>
-        <h2 class="section-title">运动</h2>
-        <p class="section-sub">球类为主，冬天上山，有风就出门。八个常玩的。</p>
-      </div>
+  </main>
 
-      <div class="grid grid--3">
-        <article class="card">
-          <div class="card-ico" aria-hidden="true">🏓</div>
-          <h3>乒乓球</h3>
-          <p class="card-kicker">球类</p>
-        </article>
-        <article class="card">
-          <div class="card-ico" aria-hidden="true">🥎</div>
-          <h3>匹克球</h3>
-          <p class="card-kicker">球类</p>
-        </article>
-        <article class="card">
-          <div class="card-ico" aria-hidden="true">🏸</div>
-          <h3>羽毛球</h3>
-          <p class="card-kicker">球类</p>
-        </article>
-        <article class="card">
-          <div class="card-ico" aria-hidden="true">🏀</div>
-          <h3>篮球</h3>
-          <p class="card-kicker">球类</p>
-        </article>
-        <article class="card">
-          <div class="card-ico" aria-hidden="true">🎱</div>
-          <h3>桌球</h3>
-          <p class="card-kicker">球类</p>
-        </article>
-        <article class="card">
-          <div class="card-ico" aria-hidden="true">⛷️</div>
-          <h3>滑雪</h3>
-          <p class="card-kicker">冰雪</p>
-        </article>
-        <article class="card">
-          <div class="card-ico" aria-hidden="true">🚴</div>
-          <h3>骑车</h3>
-          <p class="card-kicker">户外</p>
-        </article>
-        <article class="card">
-          <div class="card-ico" aria-hidden="true">🪁</div>
-          <h3>放风筝</h3>
-          <p class="card-kicker">户外</p>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============================ 游戏 ============================ -->
-  <section class="section" id="games">
-    <div class="wrap">
-      <div class="section-head">
-        <span class="section-index">03 / Games</span>
-        <h2 class="section-title">游戏</h2>
-        <p class="section-sub">主玩《王者荣耀》。段位与战力截图放这里，换图直接替换 images/ 下的文件即可。</p>
-      </div>
-
-      <div class="grid grid--2">
-        <article class="card">
-          <h3>王者荣耀 · 最高段位 73 星</h3>
-          <p class="card-kicker">Honor of Kings</p>
-          <figure class="shot shot--portrait" style="margin-top: var(--s4)">
-            <img src="images/wangzhe-73xing.jpg" alt="王者荣耀历史最高段位 73 星截图" loading="lazy"
-                 onload="this.closest('.shot').classList.add('has-img')"
-                 onerror="this.closest('.shot').classList.add('no-img')">
-            <div class="shot-ph" aria-hidden="true">
-              <span class="shot-ph-ico">🏆</span>
-              <span>73 星段位截图</span>
-              <code>images/wangzhe-73xing.jpg</code>
-            </div>
-            <figcaption>历史最高 73 星</figcaption>
-          </figure>
-        </article>
-
-        <article class="card">
-          <h3>不知火舞 · 中山市 100 强</h3>
-          <p class="card-kicker">市榜战力</p>
-          <figure class="shot shot--portrait" style="margin-top: var(--s4)">
-            <img src="images/buyaohuowu-top100.jpg" alt="不知火舞中山市 100 强战力截图" loading="lazy"
-                 onload="this.closest('.shot').classList.add('has-img')"
-                 onerror="this.closest('.shot').classList.add('no-img')">
-            <div class="shot-ph" aria-hidden="true">
-              <span class="shot-ph-ico">🥷</span>
-              <span>市级 100 强截图</span>
-              <code>images/buyaohuowu-top100.jpg</code>
-            </div>
-            <figcaption>不知火舞 · 中山市 100 强</figcaption>
-          </figure>
-        </article>
-      </div>
-
-      <div class="card" style="margin-top: var(--s5)">
-        <h3>常玩的英雄</h3>
-        <p class="card-kicker">擅长 &amp; 喜欢</p>
-        <ul class="chips" style="margin-top: var(--s3)">
-          <li class="chip chip--primary">不知火舞 <span class="tag">法师</span></li>
-          <li class="chip">橘右京 <span class="tag">战士 / 刺客</span></li>
-          <li class="chip">娜可露露 <span class="tag">刺客</span></li>
-          <li class="chip">宫本武藏 <span class="tag">战士</span></li>
-          <li class="chip">孙尚香 <span class="tag">射手</span></li>
-          <li class="chip">马可波罗 <span class="tag">射手</span></li>
-          <li class="chip">狄仁杰 <span class="tag">射手</span></li>
-          <li class="chip">姜子牙 <span class="tag">法师</span></li>
-        </ul>
-      </div>
-    </div>
-  </section>
-  <!-- ============================ 旅游 ============================ -->
-  <section class="section section--tint" id="travel">
-    <div class="wrap">
-      <div class="section-head">
-        <span class="section-index">04 / Travel</span>
-        <h2 class="section-title">旅游</h2>
-        <p class="section-sub">去过的城市按时间排在这里，每条带日期和照片。这一栏正在整理。</p>
-      </div>
-
-      <div class="empty-state">
-        <span class="empty-ico" aria-hidden="true">🧳</span>
-        <h3>这一栏还在攒素材</h3>
-        <p>把城市 + 日期（到天）+ 一张照片给我，我就按同样的时间线格式补进来：</p>
-        <ul>
-          <li>城市 / 地点</li>
-          <li>日期（YYYY-MM-DD，或只到月份也行）</li>
-          <li>一句想记下来的事</li>
-        </ul>
-        <p class="card-note">
-          照片放 <code>images/travel-城市名.jpg</code>，命名好了我直接接进页面。
-        </p>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============================ 社会经历 ============================ -->
-  <section class="section" id="society">
-    <div class="wrap">
-      <div class="section-head">
-        <span class="section-index">05 / Experience</span>
-        <h2 class="section-title">社会经历</h2>
-        <p class="section-sub">证件与线上的事：拿照时间精确到天，下乡的事记在照片里。</p>
-      </div>
-
-      <div class="grid grid--2">
-        <article class="card">
-          <div class="card-ico" aria-hidden="true">🚗</div>
-          <h3>机动车驾驶证</h3>
-          <p>已取得驾照，拿证时间：<b>2025 年 9 月 11 日</b>。</p>
-          <p class="card-note">
-            <span class="tag tag--success">2025-09-11 拿证</span>
-          </p>
-        </article>
-
-        <article class="card">
-          <div class="card-ico" aria-hidden="true">🤖</div>
-          <h3>潮州三下乡 · 给小学生科普 AI</h3>
-          <p>
-            大学期间随队前往潮州参加三下乡，给小学生做人工智能科普。
-            我负责<b>机器狗授课</b>与<b>机器狗演示</b>，也参与了<b>无人机群飞表演</b>。
-          </p>
-          <p class="card-note">
-            <span class="tag">机器狗授课</span>
-            <span class="tag">机器狗演示</span>
-            <span class="tag">无人机群飞表演</span>
-          </p>
-        </article>
-      </div>
-
-      <div class="shots shots--wide" style="margin-top: var(--s5)">
-        <figure class="shot" style="aspect-ratio: 16 / 9">
-          <img src="images/sanxiaxiang.jpg" alt="潮州三下乡给小学生科普 AI 的活动照片" loading="lazy"
-               onload="this.closest('.shot').classList.add('has-img')"
-               onerror="this.closest('.shot').classList.add('no-img')">
-          <div class="shot-ph" aria-hidden="true">
-            <span class="shot-ph-ico">📷</span>
-            <span>三下乡活动照片</span>
-            <code>images/sanxiaxiang.jpg</code>
-          </div>
-          <figcaption>潮州三下乡 · AI 科普（机器狗 / 无人机群飞）</figcaption>
-        </figure>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============================ 项目 ============================ -->
-  <section class="section section--tint" id="projects">
-    <div class="wrap">
-      <div class="section-head">
-        <span class="section-index">06 / Projects</span>
-        <h2 class="section-title">项目 &amp; App</h2>
-        <p class="section-sub">实验室里做出来的东西。照片位留好了，把截图丢进 images/ 就会自动出现。</p>
-      </div>
-
-      <h3 class="sub-title">单片机项目</h3>
-      <div class="grid grid--2">
-        <article class="card">
-          <h3>基于 SLE 的键鼠共享器</h3>
-          <p class="card-kicker">星闪 / NearLink · 嵌入式</p>
-          <p style="margin-top: var(--s2)">
-            用星闪（SLE）做一套键鼠共享方案，让一套键鼠在多台设备间切换。
-          </p>
-          <figure class="shot" style="margin-top: var(--s4); aspect-ratio: 16 / 10">
-            <img src="images/sle-mouse-share.jpg" alt="基于 SLE 的键鼠共享器实物照片" loading="lazy"
-                 onload="this.closest('.shot').classList.add('has-img')"
-                 onerror="this.closest('.shot').classList.add('no-img')">
-            <div class="shot-ph" aria-hidden="true">
-              <span class="shot-ph-ico">🔌</span>
-              <span>项目实物照片</span>
-              <code>images/sle-mouse-share.jpg</code>
-            </div>
-            <figcaption>基于 SLE 的键鼠共享器</figcaption>
-          </figure>
-        </article>
-
-        <article class="card">
-          <h3>基于 BS20 的 U 盘实现</h3>
-          <p class="card-kicker">海思 BS20 · 星闪模组</p>
-          <p style="margin-top: var(--s2)">
-            用海思 BS20 模组做的一个 U 盘实现。
-          </p>
-          <figure class="shot" style="margin-top: var(--s4); aspect-ratio: 16 / 10">
-            <img src="images/bs20-usb-drive.jpg" alt="基于 BS20 的 U 盘实现实物照片" loading="lazy"
-                 onload="this.closest('.shot').classList.add('has-img')"
-                 onerror="this.closest('.shot').classList.add('no-img')">
-            <div class="shot-ph" aria-hidden="true">
-              <span class="shot-ph-ico">💾</span>
-              <span>项目实物照片</span>
-              <code>images/bs20-usb-drive.jpg</code>
-            </div>
-            <figcaption>基于 BS20 的 U 盘实现</figcaption>
-          </figure>
-        </article>
-
-        <article class="card">
-          <h3>基于 STM32L475VET6 的 2048 游戏实现</h3>
-          <p class="card-kicker">STM32 · 潘多拉板</p>
-          <p style="margin-top: var(--s2)">
-            在 STM32L475VET6（正点原子潘多拉板）上实现的 2048 小游戏。
-          </p>
-          <figure class="shot" style="margin-top: var(--s4); aspect-ratio: 16 / 10">
-            <img src="images/stm32-2048.jpg" alt="STM32 上运行的 2048 游戏照片" loading="lazy"
-                 onload="this.closest('.shot').classList.add('has-img')"
-                 onerror="this.closest('.shot').classList.add('no-img')">
-            <div class="shot-ph" aria-hidden="true">
-              <span class="shot-ph-ico">🎮</span>
-              <span>项目运行照片</span>
-              <code>images/stm32-2048.jpg</code>
-            </div>
-            <figcaption>STM32L475VET6 · 2048</figcaption>
-          </figure>
-        </article>
-      </div>
-
-      <h3 class="sub-title" style="margin-top: var(--s6)">App</h3>
-      <div class="grid grid--3">
-        <article class="card">
-          <h3>DeepSeek 余额显示</h3>
-          <p class="card-kicker">App</p>
-          <p style="margin-top: var(--s2)">查 DeepSeek 账户余额的小工具。</p>
-          <figure class="shot shot--portrait" style="margin-top: var(--s4)">
-            <img src="images/app-deepseek-balance.jpg" alt="DeepSeek 余额显示 App 界面截图" loading="lazy"
-                 onload="this.closest('.shot').classList.add('has-img')"
-                 onerror="this.closest('.shot').classList.add('no-img')">
-            <div class="shot-ph" aria-hidden="true">
-              <span class="shot-ph-ico">💰</span>
-              <span>App 界面截图</span>
-              <code>images/app-deepseek-balance.jpg</code>
-            </div>
-            <figcaption>DeepSeek 余额显示</figcaption>
-          </figure>
-        </article>
-
-        <article class="card">
-          <h3>vibe 神器</h3>
-          <p class="card-kicker">App</p>
-          <p style="margin-top: var(--s2)">自己写的小工具 App。</p>
-          <figure class="shot shot--portrait" style="margin-top: var(--s4)">
-            <img src="images/app-vibe.jpg" alt="vibe 神器 App 界面截图" loading="lazy"
-                 onload="this.closest('.shot').classList.add('has-img')"
-                 onerror="this.closest('.shot').classList.add('no-img')">
-            <div class="shot-ph" aria-hidden="true">
-              <span class="shot-ph-ico">📱</span>
-              <span>App 界面截图</span>
-              <code>images/app-vibe.jpg</code>
-            </div>
-            <figcaption>vibe 神器</figcaption>
-          </figure>
-        </article>
-
-        <article class="card">
-          <h3>照片直传</h3>
-          <p class="card-kicker">App</p>
-          <p style="margin-top: var(--s2)">把手机照片直接传到电脑 / 服务器。</p>
-          <figure class="shot shot--portrait" style="margin-top: var(--s4)">
-            <img src="images/app-photo-direct.jpg" alt="照片直传 App 界面截图" loading="lazy"
-                 onload="this.closest('.shot').classList.add('has-img')"
-                 onerror="this.closest('.shot').classList.add('no-img')">
-            <div class="shot-ph" aria-hidden="true">
-              <span class="shot-ph-ico">📤</span>
-              <span>App 界面截图</span>
-              <code>images/app-photo-direct.jpg</code>
-            </div>
-            <figcaption>照片直传</figcaption>
-          </figure>
-        </article>
-      </div>
-    </div>
-  </section>
-  <!-- ============================ 更新记录 ============================ -->
-  <section class="section" id="changelog">
-    <div class="wrap">
-      <div class="section-head">
-        <span class="section-index">07 / Changelog</span>
-        <h2 class="section-title">更新记录</h2>
-        <p class="section-sub">每次改动都会在这里加一条并写清日期；页面顶部与页脚的“最后更新”自动取最新一条。</p>
-      </div>
-
-      <ol class="log">
-        <li class="log-item" data-date="2026-12-10">
-          <div class="log-date">2026-12-10</div>
-          <div class="log-body">
-            <h3>站点首次上线</h3>
-            <ul>
-              <li>搭建个人主页：学历、运动、游戏、社会经历、项目 &amp; App、更新记录六个版块。</li>
-              <li>学历：记录 5 段求学经历，并加入可展开的“大学篇”（学生会篇 / 实验室篇）。</li>
-              <li>游戏：加入王者荣耀最高 73 星、不知火舞中山市 100 强的截图位置。</li>
-              <li>项目：加入基于 SLE 的键鼠共享器与三个 App 的照片位置。</li>
-            </ul>
-          </div>
-        </li>
-      </ol>
-
-      <p class="card-note" style="max-width: 70ch">
-        维护方式：改完页面后，在 <code>index.html</code> 的
-        <code>&lt;ol class="log"&gt;</code> 最上面插入一条
-        <code>&lt;li class="log-item" data-date="YYYY-MM-DD"&gt;</code>，写清这次改了什么即可。
-      </p>
-    </div>
-  </section>
-</main>
-
-<footer class="footer">
-  <div class="wrap footer-inner">
-    <p style="margin: 0">
-      © <span id="year">2026</span> 林俊轩 · 深圳技术大学 人工智能学院 物联网工程 ·
-      最后更新 <time class="last-updated" datetime="2026-12-10">2026-12-10</time>
-    </p>
-    <a class="to-top" href="#top">回到顶部 ↑</a>
-  </div>
-</footer>
+</div>
 
 <script>
-  // 1) 顶部 / 页脚的“最后更新”自动取更新记录里最新一条的日期
+  // 网站最后更新时间：同源可读时自动取 changelog.html 里最新一条的 data-date
+  // 本地双击打开（file://）会被浏览器拦截，此时保留 HTML 里写死的静态日期
   (function () {
-    var first = document.querySelector('.log-item[data-date]');
-    if (!first) return;
-    var date = first.getAttribute('data-date');
-    document.querySelectorAll('.last-updated').forEach(function (el) {
-      el.setAttribute('datetime', date);
-      el.textContent = date;
-    });
+    var el = document.querySelector('.site-updated time');
+    if (!el || !window.fetch) return;
+    fetch('changelog.html')
+      .then(function (res) { return res.ok ? res.text() : ''; })
+      .then(function (html) {
+        var m = html && html.match(/class="log-item"\s+data-date="(\d{4}-\d{2}-\d{2})"/);
+        if (!m) return;
+        el.setAttribute('datetime', m[1]);
+        el.textContent = m[1];
+      })
+      .catch(function () { /* file:// 或离线：保持静态值 */ });
   })();
-
-  // 2) 滚动时高亮当前版块的导航项
-  (function () {
-    if (!('IntersectionObserver' in window)) return;
-    var links = Array.prototype.slice.call(document.querySelectorAll('.nav a'));
-    var map = {};
-    links.forEach(function (a) {
-      var id = a.getAttribute('href').slice(1);
-      if (document.getElementById(id)) map[id] = a;
-    });
-    var current = null;
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        if (!entry.isIntersecting) return;
-        var link = map[entry.target.id];
-        if (!link || link === current) return;
-        if (current) current.removeAttribute('aria-current');
-        link.setAttribute('aria-current', 'true');
-        current = link;
-      });
-    }, { rootMargin: '-45% 0px -50% 0px', threshold: 0 });
-    Object.keys(map).forEach(function (id) {
-      io.observe(document.getElementById(id));
-    });
-  })();
-
-  // 3) 年份
-  document.getElementById('year').textContent = new Date().getFullYear();
 </script>
 </body>
 </html>
