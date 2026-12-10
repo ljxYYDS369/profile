@@ -2,7 +2,8 @@
 
 侧边栏多页面静态站，纯 HTML/CSS（无构建、无依赖），直接放 GitHub Pages。
 
-- 线上地址：https://ljxyyds369.github.io/
+- 线上地址：https://ljxYYDS369.github.io/profile/
+- 仓库：`ljxYYDS369/profile`（项目站点，main 分支根目录）
 - 本地目录：`C:\Users\Lenovo\Desktop\ljxYYDS369.github.io`
 - 打开方式：双击 `index.html` 即可本地预览（图片缺失只显示占位框，不会破图）
 
