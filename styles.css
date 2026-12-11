@@ -1121,6 +1121,67 @@ a:hover {
   border-top: 1px solid var(--line);
 }
 
+/* 项目列表：标题 / 技术栈 / 完整仓库地址 */
+.repo-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.repo-list li {
+  display: block;
+  padding: var(--s4) 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.repo-list li:first-child {
+  border-top: 1px solid var(--line);
+}
+
+.repo-list b {
+  display: inline;
+  font-weight: 600;
+  line-height: 1.6;
+}
+
+.repo-meta {
+  display: inline;
+  margin-left: 8px;
+  font-size: var(--fs-sm);
+  color: var(--text-3);
+  white-space: nowrap;
+}
+
+.repo-url {
+  display: block;
+  margin-top: 6px;
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  color: var(--primary-ink);
+  text-decoration: none;
+  word-break: break-all;
+}
+
+.repo-url:hover {
+  text-decoration: underline;
+}
+
+/* 区块标题后的 App 图标 */
+.app-icons {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s2);
+  vertical-align: middle;
+}
+
+.app-icons img {
+  width: 28px;
+  height: 28px;
+  border-radius: 7px;
+  display: block;
+}
+
 .block-title {
   display: flex;
   flex-wrap: wrap;
@@ -1257,6 +1318,11 @@ a:hover {
 
 .shot-row > .card {
   flex: 0 0 clamp(240px, 44vw, 320px);
+  scroll-snap-align: start;
+}
+
+.shot-row > .shot {
+  flex: 0 0 clamp(170px, 34vw, 220px);
   scroll-snap-align: start;
 }
 

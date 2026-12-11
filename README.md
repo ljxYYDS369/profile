@@ -2,7 +2,9 @@
 
 侧边栏多页面静态站，纯 HTML/CSS（无构建、无依赖），直接放 GitHub Pages。
 
-- 线上地址：https://ljxYYDS369.github.io/profile/
+- 线上地址（GitHub Pages）：https://ljxYYDS369.github.io/profile/
+- 树莓派 · 局域网：http://10.151.34.140:8087/apps/profile/
+- 树莓派 · 公网（ngrok 固定域名，首次访问点一下 Visit Site）：https://riveting-baked-moody.ngrok-free.dev/apps/profile/
 - 仓库：`ljxYYDS369/profile`（项目站点，main 分支根目录）
 - 本地目录：`C:\Users\Lenovo\Desktop\ljxYYDS369.github.io`
 - 打开方式：双击 `index.html` 即可本地预览（图片缺失只显示占位框，不会破图）
@@ -51,9 +53,6 @@
 | `images/pcb-board.jpg` | 自己画的拓展板 PCB 打样成品 | edu-lab.html |
 | `images/pcb-board-2.jpg` | 拓展板成品展示 | edu-lab.html |
 | `images/3d-print.jpg` | 3D 建模作品的打印成品照片 | edu-lab.html |
-| `images/sle-mouse-share.jpg` | SLE 键鼠共享器实物照 | edu-lab.html |
-| `images/bs20-usb-drive.jpg` | 基于 BS20 的 U 盘实现照片 | edu-lab.html |
-| `images/stm32-2048.jpg` | STM32 上运行的 2048 照片 | edu-lab.html |
 | `images/app-deepseek-balance.jpg` | DeepSeek 余额显示 App 截图 | edu-lab.html |
 | `images/app-vibe.jpg` | vibe 神器 App 截图 | edu-lab.html |
 | `images/app-photo-direct.jpg` | 照片直传 App 截图 | edu-lab.html |

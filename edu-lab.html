@@ -6,9 +6,6 @@
 <title>实验室 · 林俊轩</title>
 <meta name="description" content="林俊轩在 208 物联网通信实验室的经历：单片机、芯片、App 与上位机，含项目与作品照片。">
 <meta name="theme-color" content="#3b82f6">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛠️</text></svg>">
 </head>
@@ -77,6 +74,24 @@
       </section>
 
       <section class="block">
+        <h2 class="block-title">单片机项目</h2>
+        <ol class="repo-list">
+          <li>
+            <b>基于 BS20 的 SLE 无线键鼠共享器</b> <span class="repo-meta">星闪 / NearLink</span>
+            <a class="repo-url" href="https://example.com/repo-todo-1">https://example.com/repo-todo-1</a>
+          </li>
+          <li>
+            <b>基于 BS20 的 U 盘实现</b> <span class="repo-meta">海思 BS20 · 星闪模组</span>
+            <a class="repo-url" href="https://example.com/repo-todo-2">https://example.com/repo-todo-2</a>
+          </li>
+          <li>
+            <b>基于 STM32L475VET6 的 2048 游戏实现</b> <span class="repo-meta">STM32 · 潘多拉板</span>
+            <a class="repo-url" href="https://example.com/repo-todo-3">https://example.com/repo-todo-3</a>
+          </li>
+        </ol>
+      </section>
+
+      <section class="block">
         <h2 class="block-title">作品照片</h2>
         <div class="shot-row">
           <article class="card">
@@ -138,106 +153,76 @@
       </section>
 
       <section class="block">
-        <h2 class="block-title">单片机项目</h2>
-        <div class="grid grid--3">
+        <h2 class="block-title">
+          自己的 App
+          <span class="app-icons">
+            <img src="images/app-icon-balance.png" alt="DeepSeek 余额显示 App 图标">
+            <img src="images/app-icon-vibe.png" alt="vibe 神器 App 图标">
+            <img src="images/app-icon-photo.png" alt="照片直传 App 图标">
+          </span>
+        </h2>
+        <div class="shot-row">
           <article class="card">
-            <h3>基于 SLE 的键鼠共享器</h3>
-            <p class="card-kicker">星闪 / NearLink</p>
-            <figure class="shot" style="margin-top: var(--s3); aspect-ratio: 16 / 10">
-              <img src="images/sle-mouse-share.jpg" alt="基于 SLE 的键鼠共享器实物照片" loading="lazy"
+            <h3>DeepSeek 余额显示 · 主界面</h3>
+            <figure class="shot" style="margin-top: var(--s3); aspect-ratio: 5 / 11">
+              <img src="images/app-deepseek-balance.jpg" alt="DeepSeek 余额显示 App 主界面截图" loading="lazy"
                    onload="this.closest('.shot').classList.add('has-img')"
                    onerror="this.closest('.shot').classList.add('no-img')">
-              <div class="shot-ph" aria-hidden="true">
-                <span class="shot-ph-ico">🔌</span>
-                <span>实物照片</span>
-                <code>images/sle-mouse-share.jpg</code>
-              </div>
-              <figcaption>基于 SLE 的键鼠共享器</figcaption>
+              <div class="shot-ph" aria-hidden="true"><span class="shot-ph-ico">💰</span><code>app-deepseek-balance.jpg</code></div>
             </figure>
           </article>
-
           <article class="card">
-            <h3>基于 BS20 的 U 盘实现</h3>
-            <p class="card-kicker">海思 BS20 · 星闪模组</p>
-            <figure class="shot" style="margin-top: var(--s3); aspect-ratio: 16 / 10">
-              <img src="images/bs20-usb-drive.jpg" alt="基于 BS20 的 U 盘实现实物照片" loading="lazy"
+            <h3>DeepSeek 余额显示 · 设置</h3>
+            <figure class="shot" style="margin-top: var(--s3); aspect-ratio: 5 / 11">
+              <img src="images/app-deepseek-balance-2.jpg" alt="DeepSeek 余额显示 App 设置页截图" loading="lazy"
                    onload="this.closest('.shot').classList.add('has-img')"
                    onerror="this.closest('.shot').classList.add('no-img')">
-              <div class="shot-ph" aria-hidden="true">
-                <span class="shot-ph-ico">💾</span>
-                <span>实物照片</span>
-                <code>images/bs20-usb-drive.jpg</code>
-              </div>
-              <figcaption>基于 BS20 的 U 盘实现</figcaption>
+              <div class="shot-ph" aria-hidden="true"><span class="shot-ph-ico">⚙️</span><code>app-deepseek-balance-2.jpg</code></div>
             </figure>
           </article>
-
           <article class="card">
-            <h3>基于 STM32L475VET6 的 2048 游戏实现</h3>
-            <p class="card-kicker">STM32 · 潘多拉板</p>
-            <figure class="shot" style="margin-top: var(--s3); aspect-ratio: 16 / 10">
-              <img src="images/stm32-2048.jpg" alt="STM32 上运行的 2048 游戏照片" loading="lazy"
+            <h3>DeepSeek 余额显示 · 桌面组件</h3>
+            <figure class="shot" style="margin-top: var(--s3); aspect-ratio: 5 / 11">
+              <img src="images/app-deepseek-widget.jpg" alt="DeepSeek 余额桌面组件截图" loading="lazy"
                    onload="this.closest('.shot').classList.add('has-img')"
                    onerror="this.closest('.shot').classList.add('no-img')">
-              <div class="shot-ph" aria-hidden="true">
-                <span class="shot-ph-ico">🎮</span>
-                <span>运行照片</span>
-                <code>images/stm32-2048.jpg</code>
-              </div>
-              <figcaption>STM32L475VET6 · 2048</figcaption>
+              <div class="shot-ph" aria-hidden="true"><span class="shot-ph-ico">🧩</span><code>app-deepseek-widget.jpg</code></div>
             </figure>
           </article>
-        </div>
-      </section>
-
-      <section class="block">
-        <h2 class="block-title">自己的 App</h2>
-        <div class="grid grid--3">
           <article class="card">
-            <h3>DeepSeek 余额显示</h3>
-            <p class="card-kicker">App</p>
-            <figure class="shot shot--portrait" style="margin-top: var(--s3)">
-              <img src="images/app-deepseek-balance.jpg" alt="DeepSeek 余额显示 App 界面截图" loading="lazy"
+            <h3>vibe 神器 · 工作区</h3>
+            <figure class="shot" style="margin-top: var(--s3); aspect-ratio: 5 / 11">
+              <img src="images/app-vibe.jpg" alt="vibe 神器工作区截图" loading="lazy"
                    onload="this.closest('.shot').classList.add('has-img')"
                    onerror="this.closest('.shot').classList.add('no-img')">
-              <div class="shot-ph" aria-hidden="true">
-                <span class="shot-ph-ico">💰</span>
-                <span>界面截图</span>
-                <code>images/app-deepseek-balance.jpg</code>
-              </div>
-              <figcaption>DeepSeek 余额显示</figcaption>
+              <div class="shot-ph" aria-hidden="true"><span class="shot-ph-ico">📱</span><code>app-vibe.jpg</code></div>
             </figure>
           </article>
-
           <article class="card">
-            <h3>vibe 神器</h3>
-            <p class="card-kicker">App</p>
-            <figure class="shot shot--portrait" style="margin-top: var(--s3)">
-              <img src="images/app-vibe.jpg" alt="vibe 神器 App 界面截图" loading="lazy"
+            <h3>vibe 神器 · 设置</h3>
+            <figure class="shot" style="margin-top: var(--s3); aspect-ratio: 5 / 11">
+              <img src="images/app-vibe-2.jpg" alt="vibe 神器设置页截图（v1.22）" loading="lazy"
                    onload="this.closest('.shot').classList.add('has-img')"
                    onerror="this.closest('.shot').classList.add('no-img')">
-              <div class="shot-ph" aria-hidden="true">
-                <span class="shot-ph-ico">📱</span>
-                <span>界面截图</span>
-                <code>images/app-vibe.jpg</code>
-              </div>
-              <figcaption>vibe 神器</figcaption>
+              <div class="shot-ph" aria-hidden="true"><span class="shot-ph-ico">⚙️</span><code>app-vibe-2.jpg</code></div>
             </figure>
           </article>
-
           <article class="card">
-            <h3>照片直传</h3>
-            <p class="card-kicker">App</p>
-            <figure class="shot shot--portrait" style="margin-top: var(--s3)">
-              <img src="images/app-photo-direct.jpg" alt="照片直传 App 界面截图" loading="lazy"
+            <h3>照片直传 · 上传页</h3>
+            <figure class="shot" style="margin-top: var(--s3); aspect-ratio: 5 / 11">
+              <img src="images/app-photo-direct.jpg" alt="照片直传上传页截图" loading="lazy"
                    onload="this.closest('.shot').classList.add('has-img')"
                    onerror="this.closest('.shot').classList.add('no-img')">
-              <div class="shot-ph" aria-hidden="true">
-                <span class="shot-ph-ico">📤</span>
-                <span>界面截图</span>
-                <code>images/app-photo-direct.jpg</code>
-              </div>
-              <figcaption>照片直传</figcaption>
+              <div class="shot-ph" aria-hidden="true"><span class="shot-ph-ico">📤</span><code>app-photo-direct.jpg</code></div>
+            </figure>
+          </article>
+          <article class="card">
+            <h3>照片直传 · 设置</h3>
+            <figure class="shot" style="margin-top: var(--s3); aspect-ratio: 5 / 11">
+              <img src="images/app-photo-direct-2.jpg" alt="照片直传设置页截图（v1.13）" loading="lazy"
+                   onload="this.closest('.shot').classList.add('has-img')"
+                   onerror="this.closest('.shot').classList.add('no-img')">
+              <div class="shot-ph" aria-hidden="true"><span class="shot-ph-ico">⚙️</span><code>app-photo-direct-2.jpg</code></div>
             </figure>
           </article>
         </div>
