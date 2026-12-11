@@ -1376,6 +1376,10 @@ a:hover {
   object-fit: contain;
 }
 
+.shot img {
+  cursor: zoom-in;
+}
+
 /* 图片可点击查看大图 */
 .shot-open {
   display: block;
