@@ -526,6 +526,18 @@ a:hover {
   margin-bottom: var(--s2);
 }
 
+/* 带证书图的卡片：文字行数不同也让图片统一贴底对齐 */
+.card--cert {
+  display: flex;
+  flex-direction: column;
+}
+
+.card--cert .shot {
+  width: 100%;
+  margin-top: auto;
+  padding-top: 0;
+}
+
 /* 空状态 */
 .empty-state {
   padding: var(--s6);
