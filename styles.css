@@ -1209,6 +1209,34 @@ a:hover {
   color: var(--text-3);
 }
 
+/* 彩票中奖汇总 */
+.lottery-sum {
+  display: grid;
+  gap: var(--s4);
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  padding: var(--s5);
+  border: 1px solid var(--line);
+  border-radius: var(--r-lg);
+  background: linear-gradient(135deg, color-mix(in srgb, var(--primary) 8%, var(--surface)), var(--surface));
+  box-shadow: var(--shadow-sm);
+}
+
+.lottery-sum-label {
+  display: block;
+  margin-bottom: 4px;
+  font-family: var(--font-mono);
+  font-size: var(--fs-caps);
+  letter-spacing: 0.08em;
+  color: var(--text-3);
+}
+
+.lottery-sum-value {
+  font-family: var(--font-display);
+  font-size: 1.75rem;
+  line-height: 1.2;
+  color: var(--text);
+}
+
 /* 区块标题后的 App 图标 */
 .app-icons {
   display: inline-flex;
