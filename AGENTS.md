@@ -8,7 +8,8 @@
    个人待办 / 需求清单属于私有内容，放仓库外的 `桌面\网站更新需求.txt`，不要提交进仓库。
 2. **证书/照片图片**：放进 `images/`，使用描述性英文文件名；竖版证书用
    `aspect-ratio: 300 / 427`，横版用 `4 / 3`；荣誉页新卡片记得加 `card--cert` 类（图片贴底对齐）。
-3. **提交与推送**：改动完成即用 pwsh 分步执行 `git add`（单独一条）、`git commit`（单独一条）、
-   `git push origin main`。提交信息用中文，避免中文弯引号（会导致 shell 参数拆分报错）。
+3. **提交与推送（每次改完都做，不用再问）**：改动完成后立刻分步执行 `git add`（单独一条）、
+   `git commit`（单独一条）、`git push origin main`，然后确认 Pages 构建提交与本次一致。
+   提交信息用中文，避免中文弯引号（会导致 shell 参数拆分报错）。
 4. **Git 身份**：本仓库已配置 `user.name=ljxyyds369`、`user.email=ljxyyds369@users.noreply.github.com`，
    不要改全局配置。
