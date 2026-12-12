@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>联系方式 · 林俊轩</title>
+<meta name="description" content="林俊轩的联系方式：微信二维码。">
+<meta name="theme-color" content="#3b82f6">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="images/favicon-180.png">
+</head>
+<body>
+<div class="layout">
+
+  <aside class="sidebar">
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" hidden>
+    <div class="side-top">
+      <a class="side-brand" href="index.html">林俊轩<span>LIN JUNXUAN</span></a>
+      <label class="nav-toggle-label" for="nav-toggle">☰ 菜单</label>
+    </div>
+    <nav class="side-nav" aria-label="站内导航">
+      <p class="side-group">内容</p>
+      <a href="index.html">首页</a>
+      <a href="education.html">学历</a>
+      <a href="sports.html">运动</a>
+      <a href="games.html">游戏</a>
+      <a href="lottery.html">彩票</a>
+      <a href="travel.html">旅游</a>
+      <a href="society.html">社会经历</a>
+      <a href="contact.html" aria-current="page">联系方式</a>
+    </nav>
+  </aside>
+
+  <main class="page-main" id="main">
+    <div class="page">
+
+      <nav class="breadcrumb" aria-label="面包屑"><a href="index.html">首页</a> / 联系方式</nav>
+
+      <header class="page-head">
+        <p class="eyebrow">07 / Contact</p>
+        <h1 class="page-title">联系方式</h1>
+        <p class="page-lead">有事加微信，扫码就行。</p>
+      </header>
+
+      <div class="grid grid--2">
+        <article class="card">
+          <div class="card-ico" aria-hidden="true">💬</div>
+          <h3>微信</h3>
+          <p class="card-kicker">扫码加我</p>
+          <figure class="shot shot--contain" style="aspect-ratio: 600 / 891; margin-top: var(--s3)">
+            <img src="images/wechat-qr.jpg" alt="林俊轩的微信二维码" loading="lazy"
+                 onload="this.closest('.shot').classList.add('has-img')"
+                 onerror="this.closest('.shot').classList.add('no-img')">
+          </figure>
+        </article>
+      </div>
+
+    </div>
+  </main>
+
+</div>
+  <script src="open-image.js"></script>
+</body>
+</html>
