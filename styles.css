@@ -1392,6 +1392,98 @@ a:hover {
   cursor: zoom-in;
 }
 
+/* 页内图片预览遮罩 */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: var(--s5);
+  background: rgba(17, 24, 39, 0.9);
+  cursor: zoom-out;
+}
+
+.lightbox.is-open {
+  display: flex;
+}
+
+.lightbox img {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  border-radius: var(--r-md);
+  background: var(--surface);
+  box-shadow: var(--shadow-lg);
+}
+
+.lightbox-close {
+  position: absolute;
+  top: var(--s4);
+  right: var(--s4);
+  width: 40px;
+  height: 40px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.14);
+  color: #fff;
+  font-size: 22px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.lightbox-close:hover {
+  background: rgba(255, 255, 255, 0.24);
+}
+
+/* 整页照片背景（内容区半透明磨砂）：大学篇 / 首页 */
+body.photo-bg {
+  background: var(--surface-3) url("images/bg-university.jpg") center / cover fixed no-repeat;
+}
+
+body.photo-bg-home {
+  background: #24080f url("images/bg-home.jpg") center / cover fixed no-repeat;
+}
+
+body.photo-bg .sidebar,
+body.photo-bg-home .sidebar {
+  background: color-mix(in srgb, var(--surface-2) 92%, transparent);
+  backdrop-filter: saturate(160%) blur(10px);
+}
+
+body.photo-bg .page-main {
+  background: color-mix(in srgb, var(--surface) 45%, transparent);
+  backdrop-filter: saturate(140%) blur(2px);
+}
+
+body.photo-bg-home .page-main {
+  background: color-mix(in srgb, var(--surface) 64%, transparent);
+  backdrop-filter: saturate(140%) blur(3px);
+}
+
+@media (max-width: 860px) {
+  body.photo-bg,
+  body.photo-bg-home {
+    background-attachment: scroll;
+  }
+
+  body.photo-bg .page-main,
+  body.photo-bg-home .page-main {
+    backdrop-filter: none;
+  }
+
+  body.photo-bg .page-main {
+    background: color-mix(in srgb, var(--surface) 60%, transparent);
+  }
+
+  body.photo-bg-home .page-main {
+    background: color-mix(in srgb, var(--surface) 74%, transparent);
+  }
+}
+
 /* 图片可点击查看大图 */
 .shot-open {
   display: block;

@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="styles.css">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛠️</text></svg>">
 </head>
-<body>
+<body class="photo-bg-home">
 <div class="layout">
 
   <aside class="sidebar">
@@ -26,8 +26,6 @@
       <a href="games.html">游戏</a>
       <a href="travel.html">旅游</a>
       <a href="society.html">社会经历</a>
-      <p class="side-group">关于本站</p>
-      <a href="changelog.html">更新记录</a>
     </nav>
   </aside>
 
@@ -35,9 +33,9 @@
     <div class="page">
 
       <header class="page-head">
-        <p class="eyebrow">♎ 天秤座 · 风象 · 2006 年出生 · 00 后</p>
+        <p class="eyebrow" style="color: var(--text)">♎ 天秤座 · 风象 · 2006 年出生 · 00 后</p>
         <h1 class="page-title">林俊轩</h1>
-        <p class="page-lead">2006 年出生的天秤座 00 后，风象星座，深圳技术大学在读。这里收录我的学历、荣誉、爱好与生活记录。</p>
+        <p class="page-lead" style="color: var(--text)">2006 年出生的天秤座 00 后，风象星座，深圳技术大学在读。这里收录我的学历、荣誉、爱好与生活记录。</p>
       </header>
 
       <section class="block" style="border-top: 0; margin-top: 0; padding-top: 0">
@@ -68,11 +66,6 @@
             <b>社会经历</b>
             <span>驾照 2025-09-11</span>
           </a>
-          <a class="home-card" href="changelog.html">
-            <span class="home-ico" aria-hidden="true">🗓️</span>
-            <b>更新记录</b>
-            <span>每次改动按天记录，最新一条在最上面</span>
-          </a>
         </div>
       </section>
 
@@ -82,23 +75,6 @@
 
 </div>
 
-<script>
-  // 网站最后更新时间：同源可读时自动取 changelog.html 里最新一条的 data-date
-  // 本地双击打开（file://）会被浏览器拦截，此时保留 HTML 里写死的静态日期
-  (function () {
-    var el = document.querySelector('.site-updated time');
-    if (!el || !window.fetch) return;
-    fetch('changelog.html')
-      .then(function (res) { return res.ok ? res.text() : ''; })
-      .then(function (html) {
-        var m = html && html.match(/class="log-item"\s+data-date="(\d{4}-\d{2}-\d{2})"/);
-        if (!m) return;
-        el.setAttribute('datetime', m[1]);
-        el.textContent = m[1];
-      })
-      .catch(function () { /* file:// 或离线：保持静态值 */ });
-  })();
-</script>
   <script src="open-image.js"></script>
 </body>
 </html>
