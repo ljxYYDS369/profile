@@ -1179,6 +1179,36 @@ a:hover {
   text-decoration: underline;
 }
 
+/* 旅游清单：地点 + 出行方式与关键词 */
+.travel-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.travel-list li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px var(--s3);
+  padding: var(--s4) 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.travel-list li:first-child {
+  border-top: 1px solid var(--line);
+}
+
+.travel-list b {
+  font-size: 1.0625rem;
+  font-weight: 600;
+}
+
+.travel-meta {
+  font-size: var(--fs-sm);
+  color: var(--text-3);
+}
+
 /* 区块标题后的 App 图标 */
 .app-icons {
   display: inline-flex;
