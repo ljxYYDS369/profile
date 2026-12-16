@@ -1369,7 +1369,8 @@ a:hover {
 }
 
 .school-more {
-  margin-left: 6px;
+  display: block;
+  margin-top: 4px;
   font-size: var(--fs-sm);
   font-weight: 400;
   color: var(--primary-ink);
