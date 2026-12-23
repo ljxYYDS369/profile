@@ -1507,13 +1507,10 @@ body.photo-bg-home {
   background: #24080f url("images/bg-home.jpg") center / cover fixed no-repeat;
 }
 
-body.photo-bg .sidebar {
-  background: color-mix(in srgb, var(--surface-2) 92%, transparent);
-  backdrop-filter: saturate(160%) blur(10px);
-}
-
+body.photo-bg .sidebar,
 body.photo-bg-home .sidebar {
   background: color-mix(in srgb, var(--surface-2) 92%, transparent);
+  backdrop-filter: saturate(160%) blur(10px);
 }
 
 body.photo-bg .page-main {
@@ -1523,6 +1520,7 @@ body.photo-bg .page-main {
 
 body.photo-bg-home .page-main {
   background: color-mix(in srgb, var(--surface) 64%, transparent);
+  backdrop-filter: saturate(140%) blur(3px);
 }
 
 @media (max-width: 860px) {
