@@ -41,6 +41,16 @@
       </header>
 
       <section class="block" style="border-top: 0; margin-top: 0; padding-top: 0">
+        <div class="search-box">
+          <input type="search" id="siteSearch" class="search-input" placeholder="搜索：彩票 / 旅游 / 游戏 / 小学…"
+                 autocomplete="off" aria-label="站内搜索"
+                 onkeydown="if(event.key==='Enter'){window.SiteSearch.go(this.value)}">
+          <button type="button" class="search-go" onclick="window.SiteSearch.go(document.getElementById('siteSearch').value)">搜索</button>
+        </div>
+        <p class="search-hint">回车或点「搜索」直达对应页面</p>
+      </section>
+
+      <section class="block" style="border-top: 0; margin-top: 0; padding-top: 0">
         <h2 class="block-title">内容</h2>
         <div class="home-grid">
           <a class="home-card" href="lottery.html">
@@ -81,7 +91,6 @@
         </div>
       </section>
 
-<<<<<<< HEAD
       <p class="site-updated">网站最后更新时间 <time datetime="2026-12-26">2026-12-26</time></p>
     </div>
   </main>
@@ -89,5 +98,6 @@
 </div>
 
   <script src="open-image.js"></script>
+  <script src="search.js"></script>
 </body>
 </html>
