@@ -1156,6 +1156,14 @@ a:hover {
   line-height: 1.6;
 }
 
+/* App 列表：标题下的第二行简介 */
+.repo-desc {
+  margin: 2px 0 0;
+  font-size: var(--fs-sm);
+  color: var(--text-3);
+  line-height: 1.6;
+}
+
 .repo-meta {
   display: inline;
   margin-left: 8px;
